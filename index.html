@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مينا للكيدراما - Mina Kdrama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Reem+Kufi:wght@500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --main-pink: #ff85a2; /* وردي غامق للعنوان */
+            --bg-pink: #fff0f3;   /* وردي فاتح جداً للخلفية */
+            --dark-pink: #c9184a; /* وردي بروفيشنال للروابط */
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-pink);
+            font-family: 'Tajawal', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #4a4a4a;
+        }
+
+        /* حاوية الموقع */
+        .container {
+            width: 90%;
+            max-width: 800px;
+            background: var(--white);
+            margin: 40px 0;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 133, 162, 0.2);
+            text-align: center;
+            border: 2px solid rgba(255, 133, 162, 0.1);
+        }
+
+        /* العنوان الرئيسي */
+        h1 {
+            font-family: 'Reem+Kufi', sans-serif;
+            color: var(--dark-pink);
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* الصورة المركزية */
+        .main-img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .main-img:hover {
+            transform: scale(1.02);
+        }
+
+        /* الوصف */
+        .description {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin: 20px 0;
+            padding: 0 15px;
+        }
+
+        /* قسم حساب التيك توك */
+        .tiktok-section {
+            background: var(--bg-pink);
+            padding: 15px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-top: 20px;
+            border: 1px dashed var(--main-pink);
+        }
+
+        .username {
+            font-weight: bold;
+            color: var(--dark-pink);
+            font-size: 1.3rem;
+            text-decoration: none;
+        }
+
+        /* لمسة إضافية: قائمة أنواع الدراما */
+        .tags {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: var(--main-pink);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: #999;
+            padding-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>مينا للكيدراما</h1>
+
+        <img src="https://i.pinimg.com/736x/e7/76/3c/e7763c79d26c05c423774e2afcb7fcc1.jpg" 
+             alt="Mina Kdrama Poster" 
+             class="main-img">
+
+        <div class="description">
+            <p>أهلاً بكم في المساحة الخاصة لمتابعين <strong>مينا</strong> على تيك توك! ✨</p>
+            <p>هنا تجدون أحدث <strong>أخبار الكيدراما</strong>، وتغطية شاملة لكل أخبار الممثلين المفضلين لديكم. نحن نهتم بكل الأنواع: الرومانسية، الأكشن، الغموض، والدراما التاريخية.</p>
+        </div>
+
+        <div class="tags">
+            <span class="tag">أخبار حصرية</span>
+            <span class="tag">تقارير ممثلين</span>
+            <span class="tag">مراجعات دراما</span>
+        </div>
+
+        <div class="tiktok-section">
+            <p>لا تنسوا متابعتي للحصول على التحديثات اليومية:</p>
+            <a href="#" class="username">@mina_kim_19</a> 💖
+        </div>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة لمينا للكيدراما &copy; 2024
+    </footer>
+
+</body>
+</html>
